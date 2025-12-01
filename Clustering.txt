@@ -1,0 +1,28 @@
+KMeans Clustering
+How it works:
+- KMeans partitions data into k clusters by minimizing distances between points and cluster centroids.
+- Iteratively updates centroids until convergence.
+Why suitable for Iris:
+- Iris has clear groupings (3 species).
+- Low-dimensional, well-separated features make KMeans effective.
+Result:
+- Applied KMeans with n_clusters=3.
+- Visualized clusters with centroids marked.
+
+Hierarchical Clustering
+How it works:
+- Builds a tree (dendrogram) by successively merging clusters based on distance.
+- Can cut the tree at desired level to form clusters.
+Why suitable for Iris:
+- Reveals nested cluster structures.
+- Doesn’t require specifying k upfront.
+Result:
+- Dendrogram shows cluster hierarchy.
+- Applied Agglomerative Clustering with n_clusters=3.
+- Visualized clusters with color-coded points.
+
+Conclusion
+- Both methods separate Iris data into 3 clusters.
+- KMeans: fast, simple, good for well-separated groups.
+- Hierarchical: shows relationships between clusters, useful for deeper insights.
+
